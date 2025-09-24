@@ -1,0 +1,8 @@
+-- Supprimer la colonne type de la table grades
+-- CREATE TABLE grades (
+--   ...
+--   value DOUBLE NOT NULL,
+--   -- coefficient DOUBLE NOT NULL, <-- à supprimer
+--   comment TEXT,
+--   ...
+-- ); 

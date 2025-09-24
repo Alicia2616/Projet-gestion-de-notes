@@ -1,0 +1,51 @@
+/* You can add global styles to this file, and also import other style files */
+@use '@angular/material' as mat;
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Styles globaux pour les formulaires Material */
+.mat-mdc-form-field {
+    width: 100%;
+}
+
+/* Styles pour les cartes Material */
+.mat-mdc-card {
+    margin: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+/* Styles pour les boutons Material */
+.mat-mdc-button, .mat-mdc-raised-button {
+    margin: 8px;
+}
+
+/* Styles pour les messages d'erreur */
+.mat-mdc-form-field-error {
+    color: #f44336;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Styles pour les spinners */
+.mat-mdc-progress-spinner {
+    margin: 0 auto;
+}
+
+/* Styles pour les snackbars */
+.mat-mdc-snack-bar-container {
+    &.success-snackbar {
+        --mdc-snackbar-container-color: #4caf50;
+        --mat-mdc-snack-bar-button-color: #fff;
+        --mdc-snackbar-supporting-text-color: #fff;
+    }
+    &.error-snackbar {
+        --mdc-snackbar-container-color: #f44336;
+        --mat-mdc-snack-bar-button-color: #fff;
+        --mdc-snackbar-supporting-text-color: #fff;
+    }
+} 
